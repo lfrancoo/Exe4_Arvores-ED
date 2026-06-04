@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="BibliotecaArvores">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../BibliotecaArvores/out/artifacts/BibliotecaArvores_jar/BibliotecaArvores.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
